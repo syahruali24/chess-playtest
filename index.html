@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Catur — Main Catur di HP</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♞</text></svg>" />
+  <script type="module" crossorigin src="./assets/index-BSkrJ2pz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dm_5LQuu.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>♞ CATUR</h1>
+      <p class="subtitle">Main catur di HP — lawan AI atau berdua</p>
+    </header>
+
+    <section id="mode-bar">
+      <button id="btn-mode-ai" class="mode-btn active">🤖 Lawan AI</button>
+      <button id="btn-mode-2p" class="mode-btn">👥 2 Pemain</button>
+    </section>
+
+    <section id="level-bar">
+      <span class="label">Level AI:</span>
+      <button class="level-btn" data-level="mudah">Mudah</button>
+      <button class="level-btn active" data-level="sedang">Sedang</button>
+      <button class="level-btn" data-level="sulit">Sulit</button>
+    </section>
+
+    <div id="status">Giliran: <b>Putih</b></div>
+
+    <div id="captured-black" class="captured"></div>
+    <div id="board-wrap">
+      <div id="board"></div>
+      <div id="promo-modal" class="hidden">
+        <div class="promo-box">
+          <p>Promosi bidak — pilih:</p>
+          <div class="promo-choices">
+            <button data-piece="q">♕<span>Menteri</span></button>
+            <button data-piece="r">♖<span>Benteng</span></button>
+            <button data-piece="b">♗<span>Gajah</span></button>
+            <button data-piece="n">♘<span>Kuda</span></button>
+          </div>
+        </div>
+      </div>
+      <div id="gameover-modal" class="hidden">
+        <div class="promo-box">
+          <p id="gameover-title">Skakmat!</p>
+          <p id="gameover-sub"></p>
+          <button id="btn-play-again">🔄 Main Lagi</button>
+        </div>
+      </div>
+    </div>
+    <div id="captured-white" class="captured"></div>
+
+    <div id="controls">
+      <button id="btn-undo">↩️ Undo</button>
+      <button id="btn-flip">🔃 Putar Papan</button>
+      <button id="btn-new">🆕 Permainan Baru</button>
+    </div>
+
+    <section id="history-panel">
+      <h2>Riwayat Langkah</h2>
+      <ol id="history"></ol>
+      <p id="history-empty">Belum ada langkah. Putih jalan duluan.</p>
+    </section>
+
+    <footer>
+      <p>Aturan catur resmi • Rokade, en passant &amp; promosi didukung • v1.0</p>
+    </footer>
+  </div>
+</body>
+</html>
